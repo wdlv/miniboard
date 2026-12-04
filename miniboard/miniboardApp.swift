@@ -10,8 +10,9 @@ import SwiftUI
 @main
 struct miniboardApp: App {
     var body: some Scene {
-        WindowGroup {
+        MenuBarExtra("miniboard", systemImage: "rectangle.split.2x1") {
             ContentView()
         }
+        .menuBarExtraStyle(.window)
     }
 }
