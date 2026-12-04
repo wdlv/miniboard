@@ -5,6 +5,10 @@ To get the working miniboard.app:
 3. In the Finder window that pops up, open Products -> Debug in sequence.
 4. Drag miniboard.app from there into the Applications folder.
 
+Set up launch at login
+
+Open macOS System Settings -> General -> Login Items & Extensions, and under "Open at Login" click + to add miniboard.app.
+
 Note:
 Window - Organizer - Distribute App - Custom - Copy App doesn't generate a standard app (missing Contents/Info.plist)
 
